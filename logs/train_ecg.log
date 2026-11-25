@@ -1,0 +1,32 @@
+train:   648 images  per-class=[198, 163, 167, 120]
+val  :   140 images  per-class=[43, 35, 36, 26]
+test :   140 images  per-class=[43, 35, 36, 26]
+data ready in 37s
+epoch  1/15  loss 1.1713  train_acc 0.4907  val_acc 0.8071  (96s)  *saved*
+epoch  2/15  loss 0.6298  train_acc 0.8812  val_acc 0.7000  (102s)
+epoch  3/15  loss 0.5653  train_acc 0.9182  val_acc 0.9429  (101s)  *saved*
+epoch  4/15  loss 0.4841  train_acc 0.9568  val_acc 0.9071  (99s)
+epoch  5/15  loss 0.5205  train_acc 0.9429  val_acc 0.8429  (98s)
+epoch  6/15  loss 0.5119  train_acc 0.9414  val_acc 0.9571  (100s)  *saved*
+epoch  7/15  loss 0.4267  train_acc 0.9861  val_acc 0.9643  (102s)  *saved*
+epoch  8/15  loss 0.4302  train_acc 0.9753  val_acc 0.9714  (104s)  *saved*
+epoch  9/15  loss 0.4018  train_acc 0.9969  val_acc 0.9929  (104s)  *saved*
+epoch 10/15  loss 0.4020  train_acc 0.9907  val_acc 0.9857  (108s)
+epoch 11/15  loss 0.3929  train_acc 0.9938  val_acc 0.9929  (105s)  *saved*
+epoch 12/15  loss 0.3932  train_acc 0.9938  val_acc 0.9929  (105s)  *saved*
+epoch 13/15  loss 0.3922  train_acc 0.9954  val_acc 0.9929  (107s)  *saved*
+epoch 14/15  loss 0.3851  train_acc 0.9985  val_acc 0.9929  (107s)  *saved*
+epoch 15/15  loss 0.3916  train_acc 0.9969  val_acc 0.9929  (106s)  *saved*
+                                      precision    recall  f1-score   support
+
+                          Normal ECG     0.9773    1.0000    0.9885        43
+     Abnormal heartbeat (arrhythmia)     1.0000    0.9429    0.9706        35
+Myocardial infarction (heart attack)     1.0000    1.0000    1.0000        36
+    History of myocardial infarction     0.9630    1.0000    0.9811        26
+
+                            accuracy                         0.9857       140
+                           macro avg     0.9851    0.9857    0.9851       140
+                        weighted avg     0.9861    0.9857    0.9856       140
+
+TEST accuracy 0.9857 | macro-F1 0.9851 | AUC 0.9994 | disease-vs-healthy {'accuracy': 0.9928571428571429, 'sensitivity': 0.9896907216494846, 'specificity': 1.0}
+done in 26.5 min

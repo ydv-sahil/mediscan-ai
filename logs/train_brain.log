@@ -1,0 +1,23 @@
+train:  5143 images  per-class=[1189, 1206, 1436, 1312]
+val  :   569 images  per-class=[132, 133, 159, 145]
+test :  1311 images  per-class=[300, 306, 405, 300]
+data ready in 92s
+epoch  1/6  loss 0.6812  train_acc 0.8339  val_acc 0.9069  (300s)  *saved*
+epoch  2/6  loss 0.4682  train_acc 0.9561  val_acc 0.9789  (286s)  *saved*
+epoch  3/6  loss 0.4272  train_acc 0.9743  val_acc 0.9807  (277s)  *saved*
+epoch  4/6  loss 0.3974  train_acc 0.9876  val_acc 0.9912  (273s)  *saved*
+epoch  5/6  loss 0.3793  train_acc 0.9944  val_acc 0.9912  (276s)  *saved*
+epoch  6/6  loss 0.3740  train_acc 0.9971  val_acc 0.9930  (7124s)  *saved*
+                  precision    recall  f1-score   support
+
+    Glioma tumor     1.0000    0.9933    0.9967       300
+Meningioma tumor     0.9775    0.9935    0.9854       306
+        No tumor     0.9975    0.9926    0.9950       405
+ Pituitary tumor     0.9967    0.9933    0.9950       300
+
+        accuracy                         0.9931      1311
+       macro avg     0.9929    0.9932    0.9930      1311
+    weighted avg     0.9932    0.9931    0.9932      1311
+
+TEST accuracy 0.9931 | macro-F1 0.9930 | AUC 0.9996 | disease-vs-healthy {'accuracy': 0.9969488939740656, 'sensitivity': 0.9988962472406181, 'specificity': 0.9925925925925926}
+done in 144.2 min

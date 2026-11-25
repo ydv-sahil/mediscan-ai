@@ -1,0 +1,72 @@
+{
+  "task": "brain",
+  "model": "ResNet-18 (ImageNet pretrained, fine-tuned)",
+  "epochs": 6,
+  "best_epoch": 6,
+  "best_val_acc": 0.9929701089859009,
+  "n_train": 5143,
+  "n_val": 569,
+  "n_test": 1311,
+  "test_accuracy": 0.9931350350379944,
+  "test_macro_f1": 0.9930274915532967,
+  "test_macro_auc_ovr": 0.9996243764577614,
+  "binary_disease_vs_healthy": {
+    "accuracy": 0.9969488939740656,
+    "sensitivity": 0.9988962472406181,
+    "specificity": 0.9925925925925926
+  },
+  "per_class": {
+    "Glioma tumor": {
+      "precision": 1.0,
+      "recall": 0.9933333333333333,
+      "f1-score": 0.9966555183946488,
+      "support": 300.0
+    },
+    "Meningioma tumor": {
+      "precision": 0.977491961414791,
+      "recall": 0.9934640522875817,
+      "f1-score": 0.9854132901134521,
+      "support": 306.0
+    },
+    "No tumor": {
+      "precision": 0.9975186104218362,
+      "recall": 0.9925925925925926,
+      "f1-score": 0.995049504950495,
+      "support": 405.0
+    },
+    "Pituitary tumor": {
+      "precision": 0.9966555183946488,
+      "recall": 0.9933333333333333,
+      "f1-score": 0.994991652754591,
+      "support": 300.0
+    }
+  },
+  "training_minutes": 30.0,
+  "history": {
+    "train_loss": [
+      0.6812147471127333,
+      0.46819526765473085,
+      0.4272477188544725,
+      0.3974465791722019,
+      0.3792823818889824,
+      0.37399298770868566
+    ],
+    "train_acc": [
+      0.8339490569706397,
+      0.9560567762006611,
+      0.9743340462764923,
+      0.987555901224966,
+      0.9943612677425627,
+      0.9970834143496013
+    ],
+    "val_acc": [
+      0.9068541526794434,
+      0.9789103865623474,
+      0.9806678295135498,
+      0.9912126660346985,
+      0.9912126660346985,
+      0.9929701089859009
+    ]
+  },
+  "training_time_note": "~30 min of CPU compute (data loading 1.5 min + ~4.7 min/epoch). Wall-clock was 144 min because the computer paused (sleep) during epoch 6."
+}
